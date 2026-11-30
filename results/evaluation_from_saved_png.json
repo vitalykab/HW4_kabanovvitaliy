@@ -1,0 +1,19 @@
+{
+  "n": 1406,
+  "mean_iou": 0.901671468358059,
+  "mean_iou_by_gt_rule": {
+    "gt>0": 0.7854050689815862,
+    "gt>127": 0.901671468358059,
+    "gt==255": 0.7724105341521733
+  },
+  "empty_gt_by_rule": {
+    "gt>0": 0,
+    "gt>127": 0,
+    "gt==255": 49
+  },
+  "verified_png_values": [
+    0,
+    255
+  ],
+  "native_shapes_and_paths_verified": true
+}

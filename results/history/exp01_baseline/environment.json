@@ -1,0 +1,5 @@
+{
+  "torch": "2.8.0",
+  "device": "mps",
+  "train_images": 8382
+}

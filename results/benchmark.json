@@ -1,0 +1,231 @@
+{
+  "device": "mps",
+  "machine": "arm64",
+  "torch_version": "2.8.0",
+  "cpu_threads": 4,
+  "input_size": 224,
+  "dtype": "torch.float32",
+  "ordinary_batch_size": 1,
+  "fast_batch_size": 8,
+  "count": 128,
+  "selection": "Evenly spaced over sorted validation relative paths",
+  "image_paths": [
+    "001.Black_footed_Albatross/Black_Footed_Albatross_0003_796136.jpg",
+    "002.Laysan_Albatross/Laysan_Albatross_0035_876.jpg",
+    "004.Groove_billed_Ani/Groove_Billed_Ani_0002_1670.jpg",
+    "005.Crested_Auklet/Crested_Auklet_0074_794949.jpg",
+    "007.Parakeet_Auklet/Parakeet_Auklet_0059_795973.jpg",
+    "009.Brewer_Blackbird/Brewer_Blackbird_0095_2610.jpg",
+    "010.Red_winged_Blackbird/Red_Winged_Blackbird_0096_5019.jpg",
+    "012.Yellow_headed_Blackbird/Yellow_Headed_Blackbird_0051_8387.jpg",
+    "014.Indigo_Bunting/Indigo_Bunting_0018_11883.jpg",
+    "015.Lazuli_Bunting/Lazuli_Bunting_0076_14662.jpg",
+    "017.Cardinal/Cardinal_0002_18424.jpg",
+    "018.Spotted_Catbird/Spotted_Catbird_0040_796820.jpg",
+    "020.Yellow_breasted_Chat/Yellow_Breasted_Chat_0061_21967.jpg",
+    "021.Eastern_Towhee/Eastern_Towhee_0108_22182.jpg",
+    "023.Brandt_Cormorant/Brandt_Cormorant_0074_22881.jpg",
+    "025.Pelagic_Cormorant/Pelagic_Cormorant_0019_23546.jpg",
+    "026.Bronzed_Cowbird/Bronzed_Cowbird_0054_24159.jpg",
+    "028.Brown_Creeper/Brown_Creeper_0002_24838.jpg",
+    "029.American_Crow/American_Crow_0066_25827.jpg",
+    "031.Black_billed_Cuckoo/Black_Billed_Cuckoo_0032_26292.jpg",
+    "032.Mangrove_Cuckoo/Mangrove_Cuckoo_0041_26370.jpg",
+    "034.Gray_crowned_Rosy_Finch/Gray_Crowned_Rosy_Finch_0016_27181.jpg",
+    "035.Purple_Finch/Purple_Finch_0110_27750.jpg",
+    "037.Acadian_Flycatcher/Acadian_Flycatcher_0060_795604.jpg",
+    "039.Least_Flycatcher/Least_Flycatcher_0001_30221.jpg",
+    "040.Olive_sided_Flycatcher/Olive_Sided_Flycatcher_0069_30544.jpg",
+    "042.Vermilion_Flycatcher/Vermilion_Flycatcher_0039_42423.jpg",
+    "044.Frigatebird/Frigatebird_0045_42823.jpg",
+    "045.Northern_Fulmar/Northern_Fulmar_0047_43698.jpg",
+    "047.American_Goldfinch/American_Goldfinch_0040_32323.jpg",
+    "048.European_Goldfinch/European_Goldfinch_0067_794637.jpg",
+    "050.Eared_Grebe/Eared_Grebe_0020_34131.jpg",
+    "051.Horned_Grebe/Horned_Grebe_0095_34491.jpg",
+    "052.Pied_billed_Grebe/Pied_Billed_Grebe_0071_35386.jpg",
+    "054.Blue_Grosbeak/Blue_Grosbeak_0092_36711.jpg",
+    "056.Pine_Grosbeak/Pine_Grosbeak_0091_38811.jpg",
+    "058.Pigeon_Guillemot/Pigeon_Guillemot_0005_40375.jpg",
+    "059.California_Gull/California_Gull_0096_40978.jpg",
+    "061.Heermann_Gull/Heermann_Gull_0044_45705.jpg",
+    "063.Ivory_Gull/Ivory_Gull_0007_49364.jpg",
+    "064.Ring_billed_Gull/Ring_Billed_Gull_0129_51246.jpg",
+    "066.Western_Gull/Western_Gull_0097_54508.jpg",
+    "068.Ruby_throated_Hummingbird/Ruby_Throated_Hummingbird_0055_57781.jpg",
+    "069.Rufous_Hummingbird/Rufous_Hummingbird_0052_59581.jpg",
+    "071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0011_60963.jpg",
+    "072.Pomarine_Jaeger/Pomarine_Jaeger_0046_61301.jpg",
+    "074.Florida_Jay/Florida_Jay_0011_64920.jpg",
+    "075.Green_Jay/Green_Jay_0059_65586.jpg",
+    "077.Tropical_Kingbird/Tropical_Kingbird_0018_69619.jpg",
+    "078.Gray_Kingbird/Gray_Kingbird_0075_70188.jpg",
+    "080.Green_Kingfisher/Green_Kingfisher_0074_71214.jpg",
+    "082.Ringed_Kingfisher/Ringed_Kingfisher_0014_72798.jpg",
+    "083.White_breasted_Kingfisher/White_Breasted_Kingfisher_0117_73283.jpg",
+    "085.Horned_Lark/Horned_Lark_0059_74144.jpg",
+    "087.Mallard/Mallard_0020_76239.jpg",
+    "088.Western_Meadowlark/Western_Meadowlark_0050_77864.jpg",
+    "089.Hooded_Merganser/Hooded_Merganser_0074_796757.jpg",
+    "091.Mockingbird/Mockingbird_0025_79935.jpg",
+    "092.Nighthawk/Nighthawk_0072_795336.jpg",
+    "094.White_breasted_Nuthatch/White_Breasted_Nuthatch_0055_86075.jpg",
+    "095.Baltimore_Oriole/Baltimore_Oriole_0130_89596.jpg",
+    "097.Orchard_Oriole/Orchard_Oriole_0070_91383.jpg",
+    "098.Scott_Oriole/Scott_Oriole_0069_92271.jpg",
+    "100.Brown_Pelican/Brown_Pelican_0097_93767.jpg",
+    "102.Western_Wood_Pewee/Western_Wood_Pewee_0019_795046.jpg",
+    "104.American_Pipit/American_Pipit_0031_99607.jpg",
+    "105.Whip_poor_Will/Whip_Poor_Will_0034_796413.jpg",
+    "106.Horned_Puffin/Horned_Puffin_0084_100637.jpg",
+    "108.White_necked_Raven/White_Necked_Raven_0014_102687.jpg",
+    "110.Geococcyx/Geococcyx_0024_104243.jpg",
+    "111.Loggerhead_Shrike/Loggerhead_Shrike_0071_105040.jpg",
+    "113.Baird_Sparrow/Baird_Sparrow_0001_794578.jpg",
+    "114.Black_throated_Sparrow/Black_Throated_Sparrow_0090_107295.jpg",
+    "116.Chipping_Sparrow/Chipping_Sparrow_0021_109588.jpg",
+    "117.Clay_colored_Sparrow/Clay_Colored_Sparrow_0083_110734.jpg",
+    "119.Field_Sparrow/Field_Sparrow_0047_113801.jpg",
+    "120.Fox_Sparrow/Fox_Sparrow_0122_114776.jpg",
+    "122.Harris_Sparrow/Harris_Sparrow_0010_116376.jpg",
+    "123.Henslow_Sparrow/Henslow_Sparrow_0075_116805.jpg",
+    "125.Lincoln_Sparrow/Lincoln_Sparrow_0013_117202.jpg",
+    "126.Nelson_Sharp_tailed_Sparrow/Nelson_Sharp_Tailed_Sparrow_0071_796946.jpg",
+    "128.Seaside_Sparrow/Seaside_Sparrow_0012_120732.jpg",
+    "129.Song_Sparrow/Song_Sparrow_0110_120872.jpg",
+    "131.Vesper_Sparrow/Vesper_Sparrow_0044_125470.jpg",
+    "132.White_crowned_Sparrow/White_Crowned_Sparrow_0085_127194.jpg",
+    "134.Cape_Glossy_Starling/Cape_Glossy_Starling_0068_129446.jpg",
+    "136.Barn_Swallow/Barn_Swallow_0016_130678.jpg",
+    "137.Cliff_Swallow/Cliff_Swallow_0055_133624.jpg",
+    "139.Scarlet_Tanager/Scarlet_Tanager_0073_138108.jpg",
+    "140.Summer_Tanager/Summer_Tanager_0064_140725.jpg",
+    "142.Black_Tern/Black_Tern_0010_144341.jpg",
+    "143.Caspian_Tern/Caspian_Tern_0072_147667.jpg",
+    "145.Elegant_Tern/Elegant_Tern_0005_150708.jpg",
+    "146.Forsters_Tern/Forsters_Tern_0097_151731.jpg",
+    "148.Green_tailed_Towhee/Green_Tailed_Towhee_0012_797435.jpg",
+    "150.Sage_Thrasher/Sage_Thrasher_0016_155566.jpg",
+    "151.Black_capped_Vireo/Black_Capped_Vireo_0034_797448.jpg",
+    "153.Philadelphia_Vireo/Philadelphia_Vireo_0055_156575.jpg",
+    "155.Warbling_Vireo/Warbling_Vireo_0009_158721.jpg",
+    "156.White_eyed_Vireo/White_Eyed_Vireo_0074_159279.jpg",
+    "158.Bay_breasted_Warbler/Bay_Breasted_Warbler_0011_159736.jpg",
+    "159.Black_and_white_Warbler/Black_And_White_Warbler_0076_160173.jpg",
+    "161.Blue_winged_Warbler/Blue_Winged_Warbler_0002_161890.jpg",
+    "162.Canada_Warbler/Canada_Warbler_0049_162379.jpg",
+    "164.Cerulean_Warbler/Cerulean_Warbler_0046_797222.jpg",
+    "165.Chestnut_sided_Warbler/Chestnut_Sided_Warbler_0127_163860.jpg",
+    "167.Hooded_Warbler/Hooded_Warbler_0112_164650.jpg",
+    "169.Magnolia_Warbler/Magnolia_Warbler_0021_165919.jpg",
+    "170.Mourning_Warbler/Mourning_Warbler_0064_166447.jpg",
+    "172.Nashville_Warbler/Nashville_Warbler_0032_167385.jpg",
+    "173.Orange_crowned_Warbler/Orange_Crowned_Warbler_0042_167614.jpg",
+    "175.Pine_Warbler/Pine_Warbler_0022_172197.jpg",
+    "176.Prairie_Warbler/Prairie_Warbler_0118_173261.jpg",
+    "178.Swainson_Warbler/Swainson_Warbler_0009_174746.jpg",
+    "180.Wilson_Warbler/Wilson_Warbler_0007_175618.jpg",
+    "181.Worm_eating_Warbler/Worm_Eating_Warbler_0067_795520.jpg",
+    "183.Northern_Waterthrush/Northern_Waterthrush_0058_177143.jpg",
+    "184.Louisiana_Waterthrush/Louisiana_Waterthrush_0081_795283.jpg",
+    "186.Cedar_Waxwing/Cedar_Waxwing_0051_178385.jpg",
+    "187.American_Three_toed_Woodpecker/American_Three_Toed_Woodpecker_0050_796186.jpg",
+    "189.Red_bellied_Woodpecker/Red_Bellied_Woodpecker_0075_180788.jpg",
+    "191.Red_headed_Woodpecker/Red_Headed_Woodpecker_0021_183454.jpg",
+    "193.Bewick_Wren/Bewick_Wren_0005_184699.jpg",
+    "194.Cactus_Wren/Cactus_Wren_0124_185501.jpg",
+    "196.House_Wren/House_Wren_0042_187098.jpg",
+    "197.Marsh_Wren/Marsh_Wren_0108_188788.jpg",
+    "199.Winter_Wren/Winter_Wren_0093_189686.jpg",
+    "200.Common_Yellowthroat/Common_Yellowthroat_0092_190573.jpg"
+  ],
+  "warmup_passes_per_mode": 1,
+  "measured_passes_per_mode": 5,
+  "forward_only": {
+    "seconds_per_pass": {
+      "ordinary": [
+        0.423010791069828,
+        0.43611462495755404,
+        0.4257877500494942,
+        0.4499880410730839,
+        0.43226466700434685
+      ],
+      "fast": [
+        0.1704084579832852,
+        0.17173591698519886,
+        0.16866462491452694,
+        0.16883429104927927,
+        0.16952887503430247
+      ]
+    },
+    "mean_ms_per_image": {
+      "ordinary": 3.3861966783661046,
+      "fast": 1.3268315093228011
+    },
+    "median_ms_per_image": {
+      "ordinary": 3.3770677109714597,
+      "fast": 1.324444336205488
+    },
+    "min_max_ms_per_image_across_passes": {
+      "ordinary": [
+        3.304771805233031,
+        3.515531570883468
+      ],
+      "fast": [
+        1.3176923821447417,
+        1.341686851446866
+      ]
+    },
+    "speedup_ratio": 2.5520924507546394,
+    "time_reduction_pct": 60.81646651537621
+  },
+  "image_to_native_mask_without_disk_write": {
+    "seconds_per_pass": {
+      "ordinary": [
+        0.8789340000366792,
+        0.8216426250291988,
+        0.8807133749360219,
+        0.8692134589655325,
+        0.8534717910224572
+      ],
+      "fast": [
+        0.44590408296789974,
+        0.4387042500311509,
+        0.46355841704644263,
+        0.4382867080857977,
+        0.4686718750745058
+      ]
+    },
+    "mean_ms_per_image": {
+      "ordinary": 6.724961328109202,
+      "fast": 3.5236333331340575
+    },
+    "median_ms_per_image": {
+      "ordinary": 6.7907301481682225,
+      "fast": 3.4836256481867167
+    },
+    "min_max_ms_per_image_across_passes": {
+      "ordinary": [
+        6.419083008040616,
+        6.880573241687671
+      ],
+      "fast": [
+        3.4241149069202947,
+        3.6614990240195766
+      ]
+    },
+    "speedup_ratio": 1.908530398118285,
+    "time_reduction_pct": 47.60366400315396
+  },
+  "mean_native_iou": {
+    "ordinary": 0.902084366434816,
+    "fast": 0.902084366434816
+  },
+  "iou_loss": 0.0,
+  "postprocessing_mean_native_iou": {
+    "bilinear_threshold_0.3": 0.8979384863685158,
+    "bilinear_threshold_0.5": 0.902084366434816,
+    "bilinear_threshold_0.7": 0.9021491244631281,
+    "threshold_0.5_then_nearest": 0.8960778254565814
+  }
+}

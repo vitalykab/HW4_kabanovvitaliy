@@ -1,0 +1,13 @@
+name: exp01_baseline
+seed: 42
+imagenet: true
+size: 160
+batch_size: 16
+eval_batch_size: 16
+epochs: 5
+workers: 0
+augment: false
+encoder_lr: 0.0002
+decoder_lr: 0.001
+weight_decay: 0.0001
+dice_weight: 0.5

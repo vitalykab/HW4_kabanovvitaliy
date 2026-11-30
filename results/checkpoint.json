@@ -1,0 +1,25 @@
+{
+  "filename": "bird-unet.pt",
+  "size_bytes": 48309731,
+  "sha256": "8a60f69d45cd5fd79ae09876c4cf07b70c22c5c8569ad0b5dbd7dbd53afd3995",
+  "config": "configs/exp03_finetune.yaml",
+  "best_epoch": 8,
+  "validation_iou_at_selection": 0.9016714683580601,
+  "runs": [
+    {
+      "name": "exp01_baseline",
+      "best_epoch": 5,
+      "validation_iou": 0.8771509561126265
+    },
+    {
+      "name": "exp02_augment",
+      "best_epoch": 5,
+      "validation_iou": 0.8770040802644727
+    },
+    {
+      "name": "exp03_finetune",
+      "best_epoch": 8,
+      "validation_iou": 0.9016714683580601
+    }
+  ]
+}

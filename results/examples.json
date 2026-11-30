@@ -1,0 +1,606 @@
+{
+  "sample": "First 63 images sorted by SHA-256 of UTF-8 POSIX relative path, or all if fewer.",
+  "selection": "Sort by native-resolution IoU, then relative path. Show minimum, lower median, maximum.",
+  "n_available": 1406,
+  "n_sample": 63,
+  "device": "cpu",
+  "size": 224,
+  "selected": [
+    {
+      "image": "033.Yellow_billed_Cuckoo/Yellow_Billed_Cuckoo_0116_26544.jpg",
+      "iou": 0.5092005685528792,
+      "height": 500,
+      "width": 333,
+      "true_positive": 13255,
+      "false_positive": 905,
+      "false_negative": 11871
+    },
+    {
+      "image": "087.Mallard/Mallard_0077_75911.jpg",
+      "iou": 0.9221961365789365,
+      "height": 403,
+      "width": 450,
+      "true_positive": 67170,
+      "false_positive": 616,
+      "false_negative": 5051
+    },
+    {
+      "image": "001.Black_footed_Albatross/Black_Footed_Albatross_0077_796114.jpg",
+      "iou": 0.9714964370546318,
+      "height": 500,
+      "width": 450,
+      "true_positive": 29039,
+      "false_positive": 571,
+      "false_negative": 281
+    }
+  ],
+  "sample_scores": [
+    {
+      "image": "033.Yellow_billed_Cuckoo/Yellow_Billed_Cuckoo_0116_26544.jpg",
+      "iou": 0.5092005685528792,
+      "height": 500,
+      "width": 333,
+      "true_positive": 13255,
+      "false_positive": 905,
+      "false_negative": 11871
+    },
+    {
+      "image": "052.Pied_billed_Grebe/Pied_Billed_Grebe_0071_35386.jpg",
+      "iou": 0.5612304120719674,
+      "height": 332,
+      "width": 500,
+      "true_positive": 6769,
+      "false_positive": 5204,
+      "false_negative": 88
+    },
+    {
+      "image": "073.Blue_Jay/Blue_Jay_0102_61494.jpg",
+      "iou": 0.7923025695099617,
+      "height": 500,
+      "width": 460,
+      "true_positive": 28553,
+      "false_positive": 2747,
+      "false_negative": 4738
+    },
+    {
+      "image": "115.Brewer_Sparrow/Brewer_Sparrow_0062_107456.jpg",
+      "iou": 0.8111467522052928,
+      "height": 375,
+      "width": 500,
+      "true_positive": 10115,
+      "false_positive": 479,
+      "false_negative": 1876
+    },
+    {
+      "image": "156.White_eyed_Vireo/White_Eyed_Vireo_0090_158958.jpg",
+      "iou": 0.8315694372741352,
+      "height": 324,
+      "width": 407,
+      "true_positive": 6443,
+      "false_positive": 1079,
+      "false_negative": 226
+    },
+    {
+      "image": "114.Black_throated_Sparrow/Black_Throated_Sparrow_0027_107278.jpg",
+      "iou": 0.8398780375127044,
+      "height": 375,
+      "width": 500,
+      "true_positive": 9090,
+      "false_positive": 60,
+      "false_negative": 1673
+    },
+    {
+      "image": "083.White_breasted_Kingfisher/White_Breasted_Kingfisher_0093_73311.jpg",
+      "iou": 0.8418521235835983,
+      "height": 385,
+      "width": 500,
+      "true_positive": 10327,
+      "false_positive": 896,
+      "false_negative": 1044
+    },
+    {
+      "image": "106.Horned_Puffin/Horned_Puffin_0040_100891.jpg",
+      "iou": 0.849944770158892,
+      "height": 500,
+      "width": 375,
+      "true_positive": 20006,
+      "false_positive": 2749,
+      "false_negative": 783
+    },
+    {
+      "image": "184.Louisiana_Waterthrush/Louisiana_Waterthrush_0054_176977.jpg",
+      "iou": 0.8612798133773076,
+      "height": 339,
+      "width": 500,
+      "true_positive": 21414,
+      "false_positive": 3002,
+      "false_negative": 447
+    },
+    {
+      "image": "154.Red_eyed_Vireo/Red_Eyed_Vireo_0071_156967.jpg",
+      "iou": 0.8651302605210421,
+      "height": 379,
+      "width": 500,
+      "true_positive": 17268,
+      "false_positive": 1406,
+      "false_negative": 1286
+    },
+    {
+      "image": "190.Red_cockaded_Woodpecker/Red_Cockaded_Woodpecker_0028_182395.jpg",
+      "iou": 0.8662845477386935,
+      "height": 338,
+      "width": 500,
+      "true_positive": 11033,
+      "false_positive": 1285,
+      "false_negative": 418
+    },
+    {
+      "image": "150.Sage_Thrasher/Sage_Thrasher_0016_155566.jpg",
+      "iou": 0.8756749076442171,
+      "height": 433,
+      "width": 500,
+      "true_positive": 18489,
+      "false_positive": 2042,
+      "false_negative": 583
+    },
+    {
+      "image": "119.Field_Sparrow/Field_Sparrow_0071_113747.jpg",
+      "iou": 0.878626462475031,
+      "height": 364,
+      "width": 500,
+      "true_positive": 9237,
+      "false_positive": 515,
+      "false_negative": 761
+    },
+    {
+      "image": "143.Caspian_Tern/Caspian_Tern_0045_145554.jpg",
+      "iou": 0.8861971830985915,
+      "height": 375,
+      "width": 500,
+      "true_positive": 11011,
+      "false_positive": 247,
+      "false_negative": 1167
+    },
+    {
+      "image": "066.Western_Gull/Western_Gull_0124_53838.jpg",
+      "iou": 0.8866626189030561,
+      "height": 325,
+      "width": 500,
+      "true_positive": 26286,
+      "false_positive": 263,
+      "false_negative": 3097
+    },
+    {
+      "image": "149.Brown_Thrasher/Brown_Thrasher_0057_155164.jpg",
+      "iou": 0.8880720690094761,
+      "height": 376,
+      "width": 500,
+      "true_positive": 20899,
+      "false_positive": 1544,
+      "false_negative": 1090
+    },
+    {
+      "image": "054.Blue_Grosbeak/Blue_Grosbeak_0074_37155.jpg",
+      "iou": 0.888484990619137,
+      "height": 349,
+      "width": 500,
+      "true_positive": 7577,
+      "false_positive": 638,
+      "false_negative": 313
+    },
+    {
+      "image": "067.Anna_Hummingbird/Anna_Hummingbird_0031_56709.jpg",
+      "iou": 0.8889872768793401,
+      "height": 375,
+      "width": 500,
+      "true_positive": 19075,
+      "false_positive": 519,
+      "false_negative": 1863
+    },
+    {
+      "image": "117.Clay_colored_Sparrow/Clay_Colored_Sparrow_0066_110819.jpg",
+      "iou": 0.8901523515124752,
+      "height": 375,
+      "width": 500,
+      "true_positive": 24189,
+      "false_positive": 885,
+      "false_negative": 2100
+    },
+    {
+      "image": "166.Golden_winged_Warbler/Golden_Winged_Warbler_0049_164509.jpg",
+      "iou": 0.8911522119470132,
+      "height": 357,
+      "width": 500,
+      "true_positive": 14262,
+      "false_positive": 1366,
+      "false_negative": 376
+    },
+    {
+      "image": "182.Yellow_Warbler/Yellow_Warbler_0061_176559.jpg",
+      "iou": 0.8930986567855489,
+      "height": 375,
+      "width": 500,
+      "true_positive": 9641,
+      "false_positive": 407,
+      "false_negative": 747
+    },
+    {
+      "image": "154.Red_eyed_Vireo/Red_Eyed_Vireo_0006_157025.jpg",
+      "iou": 0.8984979666797849,
+      "height": 351,
+      "width": 500,
+      "true_positive": 27397,
+      "false_positive": 405,
+      "false_negative": 2690
+    },
+    {
+      "image": "012.Yellow_headed_Blackbird/Yellow_Headed_Blackbird_0091_8555.jpg",
+      "iou": 0.8996626265150569,
+      "height": 335,
+      "width": 500,
+      "true_positive": 7200,
+      "false_positive": 706,
+      "false_negative": 97
+    },
+    {
+      "image": "155.Warbling_Vireo/Warbling_Vireo_0072_158422.jpg",
+      "iou": 0.9036474478197974,
+      "height": 500,
+      "width": 403,
+      "true_positive": 34982,
+      "false_positive": 2825,
+      "false_negative": 905
+    },
+    {
+      "image": "071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0006_797065.jpg",
+      "iou": 0.9056472933732068,
+      "height": 342,
+      "width": 500,
+      "true_positive": 20896,
+      "false_positive": 2147,
+      "false_negative": 30
+    },
+    {
+      "image": "073.Blue_Jay/Blue_Jay_0012_63753.jpg",
+      "iou": 0.9078875396564927,
+      "height": 360,
+      "width": 500,
+      "true_positive": 49794,
+      "false_positive": 3221,
+      "false_negative": 1831
+    },
+    {
+      "image": "056.Pine_Grosbeak/Pine_Grosbeak_0091_38811.jpg",
+      "iou": 0.9104355251921434,
+      "height": 333,
+      "width": 500,
+      "true_positive": 26653,
+      "false_positive": 1973,
+      "false_negative": 649
+    },
+    {
+      "image": "099.Ovenbird/Ovenbird_0064_93208.jpg",
+      "iou": 0.9109603487064117,
+      "height": 367,
+      "width": 500,
+      "true_positive": 25915,
+      "false_positive": 594,
+      "false_negative": 1939
+    },
+    {
+      "image": "120.Fox_Sparrow/Fox_Sparrow_0118_114884.jpg",
+      "iou": 0.9129156089406228,
+      "height": 375,
+      "width": 500,
+      "true_positive": 29489,
+      "false_positive": 2054,
+      "false_negative": 759
+    },
+    {
+      "image": "179.Tennessee_Warbler/Tennessee_Warbler_0095_174903.jpg",
+      "iou": 0.913896518863165,
+      "height": 333,
+      "width": 500,
+      "true_positive": 16303,
+      "false_positive": 422,
+      "false_negative": 1114
+    },
+    {
+      "image": "047.American_Goldfinch/American_Goldfinch_0040_32323.jpg",
+      "iou": 0.9201287910261736,
+      "height": 381,
+      "width": 500,
+      "true_positive": 17718,
+      "false_positive": 418,
+      "false_negative": 1120
+    },
+    {
+      "image": "087.Mallard/Mallard_0077_75911.jpg",
+      "iou": 0.9221961365789365,
+      "height": 403,
+      "width": 450,
+      "true_positive": 67170,
+      "false_positive": 616,
+      "false_negative": 5051
+    },
+    {
+      "image": "033.Yellow_billed_Cuckoo/Yellow_Billed_Cuckoo_0009_26656.jpg",
+      "iou": 0.9235031005387822,
+      "height": 361,
+      "width": 500,
+      "true_positive": 18169,
+      "false_positive": 563,
+      "false_negative": 942
+    },
+    {
+      "image": "036.Northern_Flicker/Northern_Flicker_0008_28591.jpg",
+      "iou": 0.9240800335805233,
+      "height": 500,
+      "width": 400,
+      "true_positive": 33022,
+      "false_positive": 2039,
+      "false_negative": 674
+    },
+    {
+      "image": "093.Clark_Nutcracker/Clark_Nutcracker_0062_85464.jpg",
+      "iou": 0.9252257118604831,
+      "height": 333,
+      "width": 500,
+      "true_positive": 11990,
+      "false_positive": 437,
+      "false_negative": 532
+    },
+    {
+      "image": "097.Orchard_Oriole/Orchard_Oriole_0070_91383.jpg",
+      "iou": 0.9256490952006294,
+      "height": 500,
+      "width": 399,
+      "true_positive": 18824,
+      "false_positive": 807,
+      "false_negative": 705
+    },
+    {
+      "image": "002.Laysan_Albatross/Laysan_Albatross_0093_725.jpg",
+      "iou": 0.9271827500883705,
+      "height": 334,
+      "width": 500,
+      "true_positive": 5246,
+      "false_positive": 169,
+      "false_negative": 243
+    },
+    {
+      "image": "095.Baltimore_Oriole/Baltimore_Oriole_0024_89720.jpg",
+      "iou": 0.9275002883838966,
+      "height": 379,
+      "width": 500,
+      "true_positive": 16081,
+      "false_positive": 328,
+      "false_negative": 929
+    },
+    {
+      "image": "021.Eastern_Towhee/Eastern_Towhee_0101_22559.jpg",
+      "iou": 0.9288258553642038,
+      "height": 500,
+      "width": 334,
+      "true_positive": 28423,
+      "false_positive": 1081,
+      "false_negative": 1097
+    },
+    {
+      "image": "134.Cape_Glossy_Starling/Cape_Glossy_Starling_0092_129349.jpg",
+      "iou": 0.9303046127067015,
+      "height": 334,
+      "width": 500,
+      "true_positive": 26723,
+      "false_positive": 942,
+      "false_negative": 1060
+    },
+    {
+      "image": "015.Lazuli_Bunting/Lazuli_Bunting_0085_14627.jpg",
+      "iou": 0.9318139361105922,
+      "height": 500,
+      "width": 439,
+      "true_positive": 24940,
+      "false_positive": 1555,
+      "false_negative": 270
+    },
+    {
+      "image": "080.Green_Kingfisher/Green_Kingfisher_0092_71106.jpg",
+      "iou": 0.9326193423389484,
+      "height": 319,
+      "width": 500,
+      "true_positive": 17329,
+      "false_positive": 335,
+      "false_negative": 917
+    },
+    {
+      "image": "049.Boat_tailed_Grackle/Boat_Tailed_Grackle_0105_33663.jpg",
+      "iou": 0.9335816636126048,
+      "height": 356,
+      "width": 500,
+      "true_positive": 31078,
+      "false_positive": 671,
+      "false_negative": 1540
+    },
+    {
+      "image": "143.Caspian_Tern/Caspian_Tern_0072_147667.jpg",
+      "iou": 0.9344064671677776,
+      "height": 315,
+      "width": 500,
+      "true_positive": 13177,
+      "false_positive": 281,
+      "false_negative": 644
+    },
+    {
+      "image": "068.Ruby_throated_Hummingbird/Ruby_Throated_Hummingbird_0108_57653.jpg",
+      "iou": 0.9348964093489641,
+      "height": 500,
+      "width": 436,
+      "true_positive": 12680,
+      "false_positive": 703,
+      "false_negative": 180
+    },
+    {
+      "image": "176.Prairie_Warbler/Prairie_Warbler_0104_172615.jpg",
+      "iou": 0.9354137400495016,
+      "height": 332,
+      "width": 500,
+      "true_positive": 27967,
+      "false_positive": 1094,
+      "false_negative": 837
+    },
+    {
+      "image": "136.Barn_Swallow/Barn_Swallow_0016_130678.jpg",
+      "iou": 0.9366114154934462,
+      "height": 333,
+      "width": 500,
+      "true_positive": 13505,
+      "false_positive": 363,
+      "false_negative": 551
+    },
+    {
+      "image": "010.Red_winged_Blackbird/Red_Winged_Blackbird_0064_4936.jpg",
+      "iou": 0.9386214992453463,
+      "height": 386,
+      "width": 500,
+      "true_positive": 16791,
+      "false_positive": 561,
+      "false_negative": 537
+    },
+    {
+      "image": "160.Black_throated_Blue_Warbler/Black_Throated_Blue_Warbler_0110_161726.jpg",
+      "iou": 0.9386845540899473,
+      "height": 381,
+      "width": 500,
+      "true_positive": 20851,
+      "false_positive": 575,
+      "false_negative": 787
+    },
+    {
+      "image": "106.Horned_Puffin/Horned_Puffin_0084_100637.jpg",
+      "iou": 0.9388422565033273,
+      "height": 332,
+      "width": 500,
+      "true_positive": 49661,
+      "false_positive": 2165,
+      "false_negative": 1070
+    },
+    {
+      "image": "034.Gray_crowned_Rosy_Finch/Gray_Crowned_Rosy_Finch_0056_797293.jpg",
+      "iou": 0.9397100850463106,
+      "height": 500,
+      "width": 375,
+      "true_positive": 27292,
+      "false_positive": 1099,
+      "false_negative": 652
+    },
+    {
+      "image": "052.Pied_billed_Grebe/Pied_Billed_Grebe_0055_35502.jpg",
+      "iou": 0.9403621800452725,
+      "height": 375,
+      "width": 500,
+      "true_positive": 10801,
+      "false_positive": 638,
+      "false_negative": 47
+    },
+    {
+      "image": "070.Green_Violetear/Green_Violetear_0094_795634.jpg",
+      "iou": 0.9466259582813336,
+      "height": 441,
+      "width": 485,
+      "true_positive": 42477,
+      "false_positive": 1289,
+      "false_negative": 1106
+    },
+    {
+      "image": "002.Laysan_Albatross/Laysan_Albatross_0076_671.jpg",
+      "iou": 0.9487721265173239,
+      "height": 375,
+      "width": 500,
+      "true_positive": 44005,
+      "false_positive": 779,
+      "false_negative": 1597
+    },
+    {
+      "image": "075.Green_Jay/Green_Jay_0059_65586.jpg",
+      "iou": 0.9490046449900464,
+      "height": 386,
+      "width": 500,
+      "true_positive": 28603,
+      "false_positive": 557,
+      "false_negative": 980
+    },
+    {
+      "image": "199.Winter_Wren/Winter_Wren_0005_189750.jpg",
+      "iou": 0.9507185313369949,
+      "height": 375,
+      "width": 500,
+      "true_positive": 25272,
+      "false_positive": 433,
+      "false_negative": 877
+    },
+    {
+      "image": "010.Red_winged_Blackbird/Red_Winged_Blackbird_0020_4050.jpg",
+      "iou": 0.9544755459858505,
+      "height": 400,
+      "width": 500,
+      "true_positive": 18618,
+      "false_positive": 180,
+      "false_negative": 708
+    },
+    {
+      "image": "108.White_necked_Raven/White_Necked_Raven_0004_102714.jpg",
+      "iou": 0.9566854558187057,
+      "height": 333,
+      "width": 500,
+      "true_positive": 83334,
+      "false_positive": 2272,
+      "false_negative": 1501
+    },
+    {
+      "image": "151.Black_capped_Vireo/Black_Capped_Vireo_0011_797488.jpg",
+      "iou": 0.9581914986471153,
+      "height": 348,
+      "width": 500,
+      "true_positive": 21956,
+      "false_positive": 493,
+      "false_negative": 465
+    },
+    {
+      "image": "019.Gray_Catbird/Gray_Catbird_0001_20695.jpg",
+      "iou": 0.9590827811086567,
+      "height": 392,
+      "width": 500,
+      "true_positive": 45590,
+      "false_positive": 908,
+      "false_negative": 1037
+    },
+    {
+      "image": "087.Mallard/Mallard_0020_76239.jpg",
+      "iou": 0.9600486881255071,
+      "height": 333,
+      "width": 500,
+      "true_positive": 35493,
+      "false_positive": 573,
+      "false_negative": 904
+    },
+    {
+      "image": "191.Red_headed_Woodpecker/Red_Headed_Woodpecker_0084_183004.jpg",
+      "iou": 0.9655875726313293,
+      "height": 418,
+      "width": 500,
+      "true_positive": 40714,
+      "false_positive": 1304,
+      "false_negative": 147
+    },
+    {
+      "image": "001.Black_footed_Albatross/Black_Footed_Albatross_0077_796114.jpg",
+      "iou": 0.9714964370546318,
+      "height": 500,
+      "width": 450,
+      "true_positive": 29039,
+      "false_positive": 571,
+      "false_negative": 281
+    }
+  ]
+}

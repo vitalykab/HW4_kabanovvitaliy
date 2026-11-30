@@ -1,0 +1,14 @@
+name: exp03_finetune
+seed: 42
+imagenet: true
+size: 224
+batch_size: 12
+eval_batch_size: 12
+epochs: 8
+workers: 0
+augment: true
+encoder_lr: 0.0001
+decoder_lr: 0.0004
+weight_decay: 0.0001
+dice_weight: 0.5
+init_from: exp02_augment
